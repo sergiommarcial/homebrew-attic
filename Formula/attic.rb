@@ -1,8 +1,8 @@
 class Attic < Formula
   desc "Offline disk explorer for macOS: where the space went and what to clean"
   homepage "https://github.com/sergiommarcial/attic"
-  url "https://github.com/sergiommarcial/attic/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "ad5d5a581f7031aa0904b217bb0877fb2a5702b0610a6ed9aa6a7a2fa8433265"
+  url "https://github.com/sergiommarcial/attic/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "0085601d58f52f6782e2f41bb89e8e2ff0aa954acb348d0a954cebc0a897adfa"
   license "MIT"
 
   depends_on "rust" => :build
